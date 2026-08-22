@@ -1,0 +1,33 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session data and workspace objects
+.RData
+.RDataTmp
+.RData.*
+
+# User-specific RStudio files
+.Rproj.user/
+
+# R Environment variables (sensitive API keys, tokens, credentials)
+.Renviron
+
+# Package development / build outputs
+/*-package.tar.gz
+/*.Rcheck/
+/.Rbuildignore
+
+# Knitr / rmarkdown cache and rendered outputs (uncomment if you want to ignore generated HTML/PDF reports)
+# *_cache/
+# *_files/
+# *.html
+# *.pdf
+
+# Large data directories (common data science setup)
+# data/raw/
+# data/processed/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
